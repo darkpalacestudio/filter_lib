@@ -22,7 +22,7 @@ jobs:
           version: 11
           platform: x64
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - uses: seanmiddleditch/gha-setup-ninja@master
 
@@ -52,7 +52,7 @@ jobs:
         with:
           cmake-version: '3.26.x'
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: CMake
         run: cmake -B ${{github.workspace}}/build .
@@ -81,7 +81,7 @@ jobs:
         run: |
           brew install cmake ninja
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: CMake
         run: cmake -B ${{github.workspace}}/build .
